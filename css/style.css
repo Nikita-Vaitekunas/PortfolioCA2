@@ -45,6 +45,11 @@ body {
     margin-left: 12px;
 }
 
+.nav-link.active {
+    color: #B5C4A5;
+    border-bottom: 2px solid #B5C4A5;
+}
+
 .navbar-brand:hover,
 .nav-link:hover {
     color: #B5C4A5;
@@ -84,6 +89,24 @@ body {
     background-position: center;
     overflow: hidden;
     scroll-snap-align: start;
+}
+
+.hero-section::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 250px;
+
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        #202923
+    );
+
+    pointer-events: none;
+    z-index: 1;
 }
 
 .hero-overlay {
@@ -128,6 +151,28 @@ body {
     padding: 100px 0;
     overflow: hidden;
     scroll-snap-align: start;
+}
+
+.page-section {
+    background: transparent;
+    transition: background-color 0.5s ease;
+}
+
+.page-section::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(0, 0, 0, 0.06)
+    );
+
+    pointer-events: none;
 }
 
 .section-content {
@@ -189,6 +234,36 @@ footer a:hover {
     color: #FFFFFF;
 }
 
+/* Scroll to top button */
+
+#scrollTopBtn {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+
+    width: 45px;
+    height: 45px;
+
+    background-color: #29352D;
+    color: #EAE9E2;
+
+    border: 1px solid #718268;
+    border-radius: 50%;
+
+    font-size: 22px;
+    cursor: pointer;
+}
+
+#scrollTopBtn:hover {
+    background-color: #718268;
+    color: #FFFFFF;
+}
+
+#scrollTopBtn.show {
+    display: block;
+}
 
 /* Smaller screens */
 
@@ -204,22 +279,14 @@ footer a:hover {
         padding: 80px 15px;
     }
 
-}
-
-
-/* Reduced motion */
-
-@media (prefers-reduced-motion: reduce) {
-
-    html {
-        scroll-behavior: auto;
-        scroll-snap-type: none;
+    .navbar .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
     }
 
-    .js-enabled .reveal {
-        opacity: 1;
-        transform: none;
-        transition: none;
+    #scrollTopBtn {
+        bottom: 15px;
+        right: 15px;
     }
 
 }
