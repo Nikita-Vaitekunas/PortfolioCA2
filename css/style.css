@@ -1,0 +1,226 @@
+
+/* General page styling */
+html {
+    min-height: 100%;
+}
+
+
+
+body {
+    min-height: 100vh;
+
+    background: linear-gradient(
+        180deg,
+        #171C1A 0%,
+        #202923 15%,
+        #292B25 30%,
+        #26352E 45%,
+        #38332C 60%,
+        #3C4437 75%,
+        #4A5140 88%,
+        #56594A 100%
+    );
+
+    color: #EAE9E2;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+
+
+/* Navigation bar */
+.navbar {
+    background-color: #080D18 !important;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #D1D5DB;
+}
+
+.nav-link:hover {
+    color: #60A5FA;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #F9FAFB;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* Hero section */
+header {
+    padding: 80px 30px !important;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+header h2 {
+    color: #60A5FA;
+    font-size: 24px;
+}
+
+/* Profile photo placeholder */
+.profile-placeholder {
+    background-color: #253247;
+    color: #CBD5E1;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+/* All sections share the same transparent background */
+section {
+    background: transparent !important;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    margin: 0;
+    padding: 80px 35px !important;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #2563EB;
+    border-color: #2563EB;
+}
+
+.btn-primary:hover {
+    background-color: #1D4ED8;
+    border-color: #1D4ED8;
+}
+
+/* Footer */
+footer {
+    color: #9CA3AF;
+}
+
+/* Smaller screens */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    header {
+        padding: 50px 20px !important;
+    }
+
+    section {
+        padding: 55px 20px !important;
+    }
+
+    .profile-placeholder {
+        margin-top: 25px;
+    }
+}
+
+
+
+/* Hero section */
+.hero-section {
+    padding-top: 110px !important;
+    padding-bottom: 110px !important;
+}
+
+/* Name */
+.hero-section h1 {
+    font-size: 46px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #E5E8DC;
+}
+
+/* Course */
+.hero-section h2 {
+    font-size: 21px;
+    font-weight: normal;
+    color: #A7B397;
+    margin-bottom: 25px;
+}
+
+/* Introduction */
+.hero-description {
+    max-width: 650px;
+    line-height: 1.8;
+    color: #D1D5CE;
+    font-size: 16px;
+}
+
+/* Project link */
+.hero-project-link {
+    margin-top: 25px;
+}
+
+.hero-project-link a {
+    color: #B5C4A5;
+    text-decoration: none;
+    border-bottom: 1px solid #718268;
+    padding-bottom: 4px;
+}
+
+.hero-project-link a:hover {
+    color: #FFFFFF;
+}
+
+/* GitHub and email */
+.hero-links {
+    margin-top: 30px;
+}
+
+.hero-links a {
+    color: #A7B397;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.hero-links a:hover {
+    color: #FFFFFF;
+}
+
+.hero-links span {
+    margin-right: 10px;
+    color: #777F70;
+}
+
+/* Profile photo placeholder */
+.profile-placeholder {
+    height: 280px;
+    width: 230px;
+    margin-left: auto;
+    background-color: #29352D;
+    border: 1px solid #52634E;
+    color: #A7B397;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Smaller screens */
+@media (max-width: 768px) {
+
+    .hero-section {
+        padding-top: 65px !important;
+        padding-bottom: 65px !important;
+    }
+
+    .hero-section h1 {
+        font-size: 36px;
+    }
+
+    .profile-placeholder {
+        margin: 35px auto 0;
+    }
+}
