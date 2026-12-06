@@ -66,7 +66,7 @@ p { color: #D1D5CE; line-height: 1.8; }
     align-items: center;
     overflow: hidden;
     scroll-snap-align: start;
-    background: url("../images/hero-background.jpg") center / cover;
+    background: url("../images/Hero.avif") center / cover;
 }
 
 .hero-overlay {
@@ -368,4 +368,73 @@ p { color: #D1D5CE; line-height: 1.8; }
     .scroll-indicator { bottom: 25px; }
     .footer-content { align-items: flex-start; }
     .footer-bottom { font-size: 10px; }
+}
+
+
+/* About section */
+
+.about-details {
+    margin-top: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.about-details div {
+    padding: 22px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.about-details span {
+    color: #A7B397;
+    font-size: 13px;
+}
+
+.about-details h5 {
+    margin: 8px 0 5px;
+}
+
+.about-details p {
+    margin: 0;
+    color: #c4c7bd;
+}
+
+@media (min-width: 992px) {
+    .about-details {
+        margin-top: 0;
+    }
+}
+
+
+/* About background image */
+
+.section-one {
+    position: relative;
+    overflow: hidden;
+    background: #202923;
+}
+
+.section-one::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("../images/About.avif") center / cover no-repeat;
+    opacity: 0.3;
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        black 20%,
+        black 80%,
+        transparent
+    );
+    mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        black 20%,
+        black 80%,
+        transparent
+    );
+}
+
+.section-one .section-content {
+    position: relative;
+    z-index: 1;
 }
