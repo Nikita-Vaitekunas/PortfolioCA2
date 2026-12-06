@@ -1,125 +1,66 @@
+// Scroll progress and buttons
 
-/* Scroll progress and top button */
+const progressBar = document.querySelector(".scroll-progress");
+const topButton = document.getElementById("scrollTopBtn");
+const scrollIndicator = document.querySelector(".scroll-indicator");
 
 window.addEventListener("scroll", function () {
-
     let scrollTop = window.scrollY;
+    let pageHeight = document.documentElement.scrollHeight - window.innerHeight;
+    let progress = (scrollTop / pageHeight) * 100;
 
-    let pageHeight = document.documentElement.scrollHeight -
-                     document.documentElement.clientHeight;
+    progressBar.style.width = progress + "%";
 
-    let progress = 0;
-
-    if (pageHeight > 0) {
-        progress = (scrollTop / pageHeight) * 100;
-    }
-
-    document.querySelector(".scroll-progress").style.width = progress + "%";
-
-
-    // Show the top button after scrolling down
-
-    const topButton = document.getElementById("scrollTopBtn");
-
-    if (scrollTop > 400) {
-        topButton.classList.add("show");
-    } else {
-        topButton.classList.remove("show");
-    }
-
+    topButton.classList.toggle("show", scrollTop > 400);
+    scrollIndicator.classList.toggle("hidden", scrollTop > 100);
 });
 
+// Back to top
 
-/* Scroll to top button */
-
-document.getElementById("scrollTopBtn").addEventListener("click", function () {
-
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
-
+topButton.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
-
-/* Reveal sections when scrolling */
+// Section animations and navigation
 
 document.documentElement.classList.add("js-enabled");
 
-const sections = document.querySelectorAll(".reveal");
-
-const observer = new IntersectionObserver(function (entries) {
-
-    entries.forEach(function (entry) {
-
-        if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            observer.unobserve(entry.target);
-        }
-
-    });
-
-}, {
-    threshold: 0.15
-});
-
-sections.forEach(function (section) {
-    observer.observe(section);
-});
-
-
-/* Highlight the current navigation link */
-
-const pageSections = document.querySelectorAll(".page-section");
+const sections = document.querySelectorAll(".page-section");
 const navLinks = document.querySelectorAll(".navbar .nav-link");
+const sectionDots = document.querySelectorAll(".section-dot");
 
-const navObserver = new IntersectionObserver(function (entries) {
-
+const sectionObserver = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {
-
         if (entry.isIntersecting) {
+            entry.target.querySelector(".reveal").classList.add("visible");
+
+            let sectionId = "#" + entry.target.id;
 
             navLinks.forEach(function (link) {
-                link.classList.remove("active");
+                link.classList.toggle("active", link.getAttribute("href") === sectionId);
             });
 
-            const activeLink = document.querySelector(
-                '.navbar .nav-link[href="#' + entry.target.id + '"]'
-            );
-
-            if (activeLink) {
-                activeLink.classList.add("active");
-            }
-
+            sectionDots.forEach(function (dot) {
+                dot.classList.toggle("active", dot.getAttribute("href") === sectionId);
+            });
         }
-
     });
-
 }, {
     rootMargin: "-30% 0px -50% 0px"
 });
 
-pageSections.forEach(function (section) {
-    navObserver.observe(section);
+sections.forEach(function (section) {
+    sectionObserver.observe(section);
 });
 
-
-/* Close mobile navigation after selecting a section */
+// Close mobile navigation after selecting a link
 
 const navbarContent = document.getElementById("navbarContent");
 
 navLinks.forEach(function (link) {
-
     link.addEventListener("click", function () {
-
         if (navbarContent.classList.contains("show")) {
-
-            const navbar = bootstrap.Collapse.getOrCreateInstance(navbarContent);
-
-            navbar.hide();
-
+            bootstrap.Collapse.getOrCreateInstance(navbarContent).hide();
         }
-
     });
-
 });
