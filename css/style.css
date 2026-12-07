@@ -1,6 +1,4 @@
-
 /* General */
-
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 70px;
@@ -10,9 +8,10 @@ html {
 body {
     min-height: 100vh;
     margin: 0;
-    background: linear-gradient(180deg, #171C1A, #202923, #292B25, #26352E, #38332C, #3C4437, #4A5140, #56594A);
     color: #EAE9E2;
     font-family: Arial, sans-serif;
+    background: linear-gradient(180deg,
+        #171C1A 0%, #202923 13%, #292B25 25%, #26352E 38%, #38332C 51%, #3C4437 64%, #4A5140 77%, #56594A 90%, #171C1A 100%);
 }
 
 h1, h2, h3, h4 {
@@ -122,7 +121,7 @@ p { color: #D1D5CE; line-height: 1.8; }
 }
 
 .hero-main h2 { font-size: 1.2rem; margin: 35px 0 15px; }
-.hero-main .hero-description { max-width: 480px; line-height: 1.8; }
+.hero-main .hero-description { max-width: 480px; }
 
 .hero-link {
     display: inline-block;
@@ -138,6 +137,7 @@ p { color: #D1D5CE; line-height: 1.8; }
 
 .hero-link:hover { color: #AAB49D; padding-left: 8px; }
 .hero-main .hero-link span { margin-left: 10px; font-size: 1.3rem; }
+
 .hero-content h1, .hero-content h2, .hero-description, .hero-link {
     animation: heroAppear .8s both;
 }
@@ -194,15 +194,29 @@ p { color: #D1D5CE; line-height: 1.8; }
     padding: 100px 0;
     overflow: hidden;
     scroll-snap-align: start;
+    background: transparent;
 }
 
-.section-one { background: #202923; }
-.section-two { background: #292B25; }
-.section-three { background: #26352E; }
-.section-four { background: #38332C; }
-.section-five { background: #3C4437; }
-.section-six { background: #4A5140; }
-.section-seven { background: #56594A; }
+.page-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity: .25;
+    z-index: 0;
+    -webkit-mask-image: linear-gradient(to bottom, transparent, black 20%, black 80%, transparent);
+    mask-image: linear-gradient(to bottom, transparent, black 20%, black 80%, transparent);
+}
+
+.section-one::before { background-image: url("../images/About.avif"); }
+.section-two::before { background-image: url("../images/Education.jpg"); }
+.section-three::before { background-image: url("../images/Projects.jpg"); }
+.section-four::before { background-image: url("../images/Experience.jpg"); }
+.section-five::before { background-image: url("../images/Skills.jpg"); }
+.section-six::before { background-image: url("../images/Interests.jpg"); }
+.section-seven::before { background-image: url("../images/Contact.jpg"); }
 
 .section-content {
     position: relative;
@@ -227,9 +241,10 @@ p { color: #D1D5CE; line-height: 1.8; }
     font-weight: bold;
     line-height: 1;
     pointer-events: none;
+    z-index: 1;
 }
 
-/* Animations */
+/* Section animations */
 
 .js-enabled .reveal {
     opacity: 0;
@@ -324,7 +339,7 @@ p { color: #D1D5CE; line-height: 1.8; }
     letter-spacing: 1px;
 }
 
-/* About section */
+/* About */
 
 .about-details {
     margin-top: 30px;
@@ -336,29 +351,85 @@ p { color: #D1D5CE; line-height: 1.8; }
     border-bottom: 1px solid rgba(255,255,255,.2);
 }
 
-.about-details span { color: #A7B397; font-size: 13px; }
 .about-details h5 { margin: 8px 0 5px; }
 .about-details p { margin: 0; color: #c4c7bd; }
 
-.section-one {
+/* Education */
+
+.education-layout {
     position: relative;
-    overflow: hidden;
-    background: #202923;
+    min-height: 560px;
+    padding: 65px 0;
 }
 
-.section-one::before {
-    content: "";
+.education-label, .education-detail span, .education-gpa span {
+    color: #B18B68;
+    font-size: .75rem;
+    letter-spacing: 3px;
+}
+
+.education-main {
+    max-width: 650px;
+    margin-left: -35px;
+}
+
+.education-main h2 {
+    margin: 25px 0;
+    color: #E9DFCE;
+    font-family: Georgia, serif;
+    font-size: clamp(3.5rem, 7vw, 6rem);
+    line-height: .95;
+}
+
+.education-main h2 span {
+    margin-left: 90px;
+    color: #B18B68;
+}
+
+.education-degree {
+    margin: 45px 0 0 90px;
+    max-width: 400px;
+    border-left: 2px solid #B18B68;
+    padding-left: 20px;
+}
+
+.education-degree p { color: #E9DFCE; font-size: 1.2rem; }
+.education-degree span { color: #c9bbaa; font-size: .75rem; letter-spacing: 2px; }
+
+.education-details {
     position: absolute;
-    inset: 0;
-    background: url("../images/About.avif") center / cover no-repeat;
-    opacity: .3;
-    -webkit-mask-image: linear-gradient(to bottom, transparent, black 20%, black 80%, transparent);
-    mask-image: linear-gradient(to bottom, transparent, black 20%, black 80%, transparent);
+    right: 0;
+    bottom: 35px;
+    width: 330px;
+    padding: 30px;
+    background: rgba(33,30,27,.75);
+    border: 1px solid rgba(233,223,206,.2);
 }
 
-.section-one .section-content { position: relative; z-index: 1; }
+.education-detail h3 {
+    margin-top: 15px;
+    color: #E9DFCE;
+    font-size: 1.3rem;
+}
 
-/* Responsive layout */
+.education-detail p, .education-gpa p { color: #c9bbaa; }
+
+.education-gpa {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(233,223,206,.2);
+}
+
+.education-gpa h3 {
+    margin: 5px 0 0;
+    color: #E9DFCE;
+    font-family: Georgia, serif;
+    font-size: 4.5rem;
+}
+
+.education-gpa p { margin: 0; }
+
+/* Responsive */
 
 @media (min-width: 992px) {
     .about-details { margin-top: 0; }
@@ -369,7 +440,6 @@ p { color: #D1D5CE; line-height: 1.8; }
     .hero-main { margin: 0; }
     .hero-main h1 { font-size: clamp(3.5rem, 13vw, 6rem); letter-spacing: -3px; }
     .hero-main h1 span { margin-left: 25px; }
-    .hero-side { display: none; }
     .hero-content { padding: 120px 0; }
     .hero-footer { left: 25px; right: 25px; font-size: 9px; }
     .page-section { padding: 80px 15px; }
@@ -379,4 +449,16 @@ p { color: #D1D5CE; line-height: 1.8; }
     .scroll-indicator { bottom: 25px; }
     .footer-content { align-items: flex-start; }
     .footer-bottom { font-size: 10px; }
+    .education-layout { padding: 40px 0; }
+    .education-main { margin: 0; }
+    .education-main h2 { font-size: 3.5rem; }
+    .education-main h2 span { margin-left: 35px; }
+    .education-degree { margin-left: 35px; }
+    .education-details {
+        position: relative;
+        width: 100%;
+        margin: 55px 0 0 15px;
+        right: auto;
+        bottom: auto;
+    }
 }
