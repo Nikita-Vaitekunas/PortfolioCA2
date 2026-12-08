@@ -317,22 +317,99 @@
 </section>
 
     <!-- Interests -->
-    <section id="interests" class="page-section section-six">
-        <div class="container section-content reveal">
-            <p class="section-number">06 / INTERESTS</p>
-            <!-- Interests content goes here -->
+<section id="interests" class="page-section section-six">
+    <div class="container section-content reveal">
+        <p class="section-number">06 / INTERESTS</p>
+
+        <h2 class="mb-5">Beyond the screen.</h2>
+
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="interest-card">
+                    <span class="interest-type">01 / MARTIAL ARTS</span>
+                    <h3>Shotokan Karate</h3>
+                    <p>Earned my black belt in 2023 after years of training and practice.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="interest-card">
+                    <span class="interest-type">02 / SPORT</span>
+                    <h3>Badminton & Cycling</h3>
+                    <p>I like staying active, playing badminton and getting out for a cycle.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="interest-card">
+                    <span class="interest-type">03 / CREATIVITY</span>
+                    <h3>Writing & Worldbuilding</h3>
+                    <p>I enjoy creating stories, developing fictional worlds and working on ideas in my spare time.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="interest-card">
+                    <span class="interest-type">04 / PERSONAL PROJECTS</span>
+                    <h3>Games & Coding</h3>
+                    <p>I like strategy games, card games and overall making my own things. Whether its code or physical.</p>
+                </div>
+            </div>
         </div>
-        <div class="background-number">06</div>
-    </section>
+    </div>
+
+    <div class="background-number">06</div>
+</section>
 
     <!-- Contact -->
-    <section id="contact" class="page-section section-seven">
-        <div class="container section-content reveal">
-            <p class="section-number">07 / CONTACT</p>
-            <!-- Contact content goes here -->
+<section id="contact" class="page-section section-seven">
+    <div class="container section-content reveal text-center">
+        <p class="section-number">07 / CONTACT</p>
+
+        <h2 class="mb-4">Let's get in touch.</h2>
+
+        <p class="contact-description">
+            Whether it's about software development, a project or just
+            having a chat, feel free to get in touch.
+        </p>
+
+        <button class="btn contact-button mt-4" data-bs-toggle="modal" data-bs-target="#contactModal">
+            SEND A MESSAGE ↗
+        </button>
+    </div>
+
+    <div class="background-number">07</div>
+</section>
+
+<!-- Contact Modal -->
+<div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content contact-modal">
+            <div class="modal-header">
+                <h2 class="modal-title" id="contactModalLabel">Send a message.</h2>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <form action="mailto:VaitekunasNikita@gmail.com" method="post" enctype="text/plain">
+                <div class="modal-body">
+                    <label for="contactName" class="form-label">Your name</label>
+                    <input type="text" class="form-control mb-3" id="contactName" name="Name" required>
+
+                    <label for="contactEmail" class="form-label">Your email</label>
+                    <input type="email" class="form-control mb-3" id="contactEmail" name="Email" required>
+
+                    <label for="contactMessage" class="form-label">Message</label>
+                    <textarea class="form-control" id="contactMessage" name="Message" rows="4" required></textarea>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn contact-button">Send message</button>
+                </div>
+            </form>
         </div>
-        <div class="background-number">07</div>
-    </section>
+    </div>
+</div>
 
     <!-- Scroll to top -->
     <button id="scrollTopBtn" aria-label="Scroll to top">↑</button>

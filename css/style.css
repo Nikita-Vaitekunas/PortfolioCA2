@@ -132,6 +132,21 @@ p { color: #D1CBC2; line-height: 1.8; }
 .skill-card h3 { margin-top: 20px; }
 .skill-card p { line-height: 2; }
 
+/* Interests */
+.interest-card { transition: .3s; }
+.interest-card:hover { transform: translateY(-5px); border-color: var(--accent); }
+.interest-type { color: var(--accent); font-size: .75rem; letter-spacing: 1px; }
+.interest-card h3 { margin-top: 20px; }
+.interest-card p { line-height: 1.8; }
+
+/* Contact */
+.contact-description { max-width: 550px; margin: 0 auto; line-height: 1.8; }
+.contact-button { color: #211E1B; background: var(--accent); border: 1px solid var(--accent); padding: 12px 25px; }
+.contact-button:hover { color: var(--accent); background: transparent; border-color: var(--accent); }
+.contact-modal { color: #EAE4DA; background: #292923; border: 1px solid var(--accent); }
+.contact-modal .modal-header, .contact-modal .modal-footer { border-color: rgba(255,255,255,.15); }
+.contact-modal .form-control { color: #EAE4DA; background: #1D1E1A; border-color: #55554B; }
+.contact-modal .form-control:focus { border-color: var(--accent); box-shadow: 0 0 0 .2rem rgba(181,181,139,.2); }
 /* Small screens */
 @media (min-width: 992px) { .about-details { margin-top: 0; } }
 @media (max-width: 768px) {
