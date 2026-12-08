@@ -1,47 +1,267 @@
-Hero Photo: https://unsplash.com/photos/sunset-GPPAjJicemU
-About Photo: https://unsplash.com/photos/aerial-photo-of-brown-moutains-JgOeRuGD_Y4
-Education: https://www.pexels.com/photo/gloomy-sky-over-land-9197272/
-Project: https://www.pexels.com/photo/landscape-mountain-with-trees-1743375/
-Experience: https://www.pexels.com/photo/a-wheat-field-under-a-stormy-sky-5845421/
-Skills: https://www.pexels.com/photo/golden-wheat-field-in-late-summer-breeze-32565436/
-Interests: https://www.pexels.com/photo/golden-leaves-in-a-forest-19543811/
-Contact: https://www.pexels.com/photo/roots-of-pine-trees-in-woods-5797964/
 
-## References
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Documentation | Nikita Vaitekunas</title>
 
-### Bootstrap documentation
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 
-- [Bootstrap 5.3 – Getting Started](https://getbootstrap.com/docs/5.3/getting-started/introduction/) – Bootstrap setup and CDN integration.
-- [Bootstrap – Navbar](https://getbootstrap.com/docs/5.3/components/navbar/) – Responsive navigation bar.
-- [Bootstrap – Grid System](https://getbootstrap.com/docs/5.3/layout/grid/) – Responsive columns and page layouts.
-- [Bootstrap – Layout Utilities](https://getbootstrap.com/docs/5.3/utilities/flex/) – Flexbox, alignment and layout utilities.
-- [Bootstrap – Cards](https://getbootstrap.com/docs/5.3/components/card/) – Project cards and content panels.
-- [Bootstrap – Modal](https://getbootstrap.com/docs/5.3/components/modal/) – Contact modal.
-- [Bootstrap – Forms](https://getbootstrap.com/docs/5.3/forms/overview/) – Form controls and contact form styling.
-- [Bootstrap – Navs and Tabs](https://getbootstrap.com/docs/5.3/components/navs-tabs/) – Navigation components.
+    <style>
+        .documentation-page { min-height: 100vh; padding: 120px 0 60px; }
+        .documentation-content { max-width: 950px; margin: auto; }
+        .documentation-card { padding: 30px; margin-bottom: 25px; background: rgba(25,29,35,.85); border: 1px solid rgba(214,160,120,.3); }
+        .documentation-card h2 { color: #D6A078; margin-bottom: 20px; }
+        .documentation-card h3 { margin-top: 25px; font-size: 1.2rem; }
+        .documentation-card li { color: #D1CBC2; line-height: 1.9; }
+        .documentation-card a { color: #D6A078; }
+        .documentation-card a:hover { color: #F0E7DA; }
+        .documentation-label { color: #D6A078; letter-spacing: 3px; font-size: .8rem; }
+    </style>
+</head>
 
-### MDN Web Docs
+<body>
 
-- [Intersection Observer API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) – Section visibility and scroll-based animations.
-- [CSS Gradients](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Images/Using_gradients) – Background gradients and image fades.
-- [CSS Flexbox](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout) – Content alignment and layouts.
-- [CSS Animations](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animations/Using) – Keyframe animations and transitions.
-- [CSS Scroll Snap](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll_snap) – Section-based scrolling.
-- [CSS Media Queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries) – Responsive layouts for different screen sizes.
-- [CSS object-fit](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-fit) – Image sizing and cropping.
-- [CSS Pseudo-elements](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Pseudo-elements) – Decorative backgrounds and visual effects.
-- [CSS Custom Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties) – Reusable CSS variables.
-- [Accessibility Media Queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion) – Reduced-motion accessibility preferences.
+    <nav class="navbar navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">NV.</a>
+            <a class="nav-link" href="index.html">Back to Portfolio ↗</a>
+        </div>
+    </nav>
 
-### Accessibility and design
+    <main class="documentation-page">
+        <div class="container documentation-content">
 
-- [W3C – Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) – Accessibility principles, contrast and keyboard navigation.
-- [Google Fonts – Knowledge](https://fonts.google.com/knowledge) – Typography and font pairing.
+            <p class="documentation-label">PORTFOLIO / DOCUMENTATION</p>
+            <h1 class="mb-4">Project Documentation.</h1>
 
-### Design inspiration
+            <div class="documentation-card">
+                <h2>Introduction</h2>
+                <p>
+                    This website was created as a personal portfolio using
+                    HTML, CSS, JavaScript and Bootstrap 5.3.3. It presents
+                    my education, projects, work experience, technical skills
+                    and personal interests in a single-page layout.
+                </p>
+                <p>
+                    The design uses individual background images and colour
+                    palettes for each section. I used CSS to control the
+                    appearance of the page, while Bootstrap helps organise
+                    the content and make the layout responsive.
+                </p>
+            </div>
 
-- [Mars Rejects](https://marsrejects.com/) – Visual inspiration for vertical scrolling layouts and website presentation.
+            <div class="documentation-card">
+                <h2>Bootstrap Components</h2>
+                <p>The website uses the following Bootstrap components and utilities:</p>
 
-### Course materials
+                <ul>
+                    <li><strong>Navbar:</strong> Provides links to the different sections of the portfolio. The active link is updated as the visitor scrolls through the page.</li>
+                    <li><strong>Navbar Collapse:</strong> Allows the navigation links to be hidden behind a toggle button on smaller screens. This keeps the navigation from taking up too much space on mobile devices.</li>
+                    <li><strong>Grid System:</strong> Containers, rows and responsive columns are used to position content. The layout changes depending on screen width, allowing items that sit beside each other on desktop to stack on smaller screens.</li>
+                    <li><strong>Modal:</strong> The contact modal opens in a separate window without navigating away from the portfolio. It is used to display the contact information and provides a clear way to access it.</li>
+                    <li><strong>Buttons:</strong> Bootstrap button classes are used for actions such as opening the contact modal and returning to the portfolio.</li>
+                    <li><strong>Form Controls:</strong> Bootstrap form styling is used for the fields inside the contact modal, keeping their appearance consistent.</li>
+                    <li><strong>Spacing Utilities:</strong> Classes such as margin and padding utilities help control the spacing between elements without needing separate CSS rules for every item.</li>
+                    <li><strong>Text Utilities:</strong> Bootstrap text classes are used to help with alignment and presentation across different screen sizes.</li>
+                </ul>
+            </div>
 
-- TU Dublin Bootstrap lectures and laboratory materials – Used as learning resources for Bootstrap components, responsive layouts and page structure.
+            <div class="documentation-card">
+                <h2>JavaScript Features</h2>
+
+                <h3>Scroll Progress Bar</h3>
+                <p>
+                    The progress bar at the top of the page shows how far the
+                    visitor has scrolled through the portfolio. JavaScript
+                    listens for the scroll event and reads the current
+                    scroll position.
+                </p>
+                <p>
+                    It compares this position with the total scrollable
+                    page height and calculates a percentage. That percentage
+                    is then used to update the width of the progress bar.
+                    This means the bar grows as the visitor moves further
+                    down the page.
+                </p>
+
+                <h3>Active Navigation</h3>
+                <p>
+                    JavaScript checks the visitor's scroll position to work
+                    out which section of the portfolio they are currently
+                    viewing. It goes through each section and compares its
+                    position with the amount the page has been scrolled.
+                </p>
+                <p>
+                    When a section is reached, its ID is compared with the
+                    links in the navigation bar. The active class is added
+                    to the matching link and removed from the others.
+                    This keeps the navigation updated as the visitor moves
+                    through the page without having to select each link.
+                </p>
+
+                <h3>Back-to-Top Button</h3>
+                <p>
+                    The back-to-top button is hidden when the visitor first
+                    loads the page. JavaScript checks the scroll position
+                    and displays the button once the visitor has moved
+                    further down the page.
+                </p>
+                <p>
+                    When clicked, the button uses the browser's scroll
+                    functionality to smoothly return the visitor to the
+                    top of the portfolio. This makes it easier to navigate
+                    back without manually scrolling through every section.
+                </p>
+
+                <h3>Mobile Navigation</h3>
+                <p>
+                    The mobile navigation uses Bootstrap's collapsed navbar
+                    component. I added JavaScript so that when a visitor
+                    selects one of the navigation links, the menu closes
+                    automatically if it is currently expanded.
+                </p>
+                <p>
+                    This prevents the menu from staying open after a section
+                    has been selected and makes navigation easier on smaller
+                    screens.
+                </p>
+            </div>
+
+            <div class="documentation-card">
+                <h2>Design and Styling</h2>
+
+                <h3>Background Images and Transitions</h3>
+                <p>
+                    Each main section uses its own background image.
+                    These are applied through CSS rather than being placed
+                    directly into the HTML. This allows the images to be
+                    positioned, resized and adjusted independently of the
+                    section content.
+                </p>
+                <p>
+                    I used a pseudo-element on each section to display
+                    the background image separately from the text and cards.
+                    Its opacity is reduced so the image does not overpower
+                    the content. A gradient mask fades the image at the top
+                    and bottom, helping the sections blend into one another
+                    instead of having obvious image boundaries.
+                </p>
+
+                <h3>Colour Themes</h3>
+                <p>
+                    CSS variables are used to give each section its own
+                    accent colour and panel background. This means the
+                    same card and text styles can be reused while still
+                    allowing each section to have a slightly different
+                    appearance.
+                </p>
+
+                <h3>Hero Animation</h3>
+                <p>
+                    The main heading, description and link in the opening
+                    section use a CSS keyframe animation. They begin slightly
+                    lower and transparent before moving into their normal
+                    position. Small delays are applied so the elements
+                    appear one after another.
+                </p>
+            </div>
+
+            <div class="documentation-card">
+                <h2>Responsive Design</h2>
+                <p>
+                    Bootstrap's grid system is combined with CSS media
+                    queries to adapt the portfolio to desktop, tablet and
+                    mobile screens.
+                </p>
+                <p>
+                    On smaller screens, the navigation collapses into a
+                    toggle menu, content columns stack vertically and
+                    certain elements are resized or repositioned. For
+                    example, the education details panel moves below the
+                    main education content instead of staying positioned
+                    beside it.
+                </p>
+                <p>
+                    The profile image also becomes smaller on mobile.
+                    These adjustments help keep the content readable
+                    and prevent elements from overlapping or extending
+                    beyond the screen.
+                </p>
+            </div>
+
+            <div class="documentation-card">
+                <h2>Image Credits</h2>
+                <ul>
+                    <li>Hero photo: <a href="https://unsplash.com/photos/sunset-GPPAjJicemU" target="_blank" rel="noopener">Unsplash</a></li>
+                    <li>About photo: <a href="https://unsplash.com/photos/aerial-photo-of-brown-moutains-JgOeRuGD_Y4" target="_blank" rel="noopener">Unsplash</a></li>
+                    <li>Education: <a href="https://www.pexels.com/photo/gloomy-sky-over-land-9197272/" target="_blank" rel="noopener">Pexels</a></li>
+                    <li>Projects: <a href="https://www.pexels.com/photo/landscape-mountain-with-trees-1743375/" target="_blank" rel="noopener">Pexels</a></li>
+                    <li>Experience: <a href="https://www.pexels.com/photo/a-wheat-field-under-a-stormy-sky-5845421/" target="_blank" rel="noopener">Pexels</a></li>
+                    <li>Skills: <a href="https://www.pexels.com/photo/golden-wheat-field-in-late-summer-breeze-32565436/" target="_blank" rel="noopener">Pexels</a></li>
+                    <li>Interests: <a href="https://www.pexels.com/photo/golden-leaves-in-a-forest-19543811/" target="_blank" rel="noopener">Pexels</a></li>
+                    <li>Contact: <a href="https://www.pexels.com/photo/roots-of-pine-trees-in-woods-5797964/" target="_blank" rel="noopener">Pexels</a></li>
+                </ul>
+                <p>The profile photograph is my own.</p>
+            </div>
+
+            <div class="documentation-card">
+                <h2>References</h2>
+
+                <h3>Bootstrap Documentation</h3>
+                <ul>
+                    <li><a href="https://getbootstrap.com/docs/5.3/getting-started/introduction/" target="_blank" rel="noopener">Bootstrap 5.3 – Getting Started</a></li>
+                    <li><a href="https://getbootstrap.com/docs/5.3/components/navbar/" target="_blank" rel="noopener">Bootstrap – Navbar</a></li>
+                    <li><a href="https://getbootstrap.com/docs/5.3/layout/grid/" target="_blank" rel="noopener">Bootstrap – Grid System</a></li>
+                    <li><a href="https://getbootstrap.com/docs/5.3/utilities/flex/" target="_blank" rel="noopener">Bootstrap – Flex Utilities</a></li>
+                    <li><a href="https://getbootstrap.com/docs/5.3/components/modal/" target="_blank" rel="noopener">Bootstrap – Modal</a></li>
+                    <li><a href="https://getbootstrap.com/docs/5.3/forms/overview/" target="_blank" rel="noopener">Bootstrap – Forms</a></li>
+                </ul>
+
+                <h3>MDN Web Docs</h3>
+                <ul>
+                    <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/Document/scroll_event" target="_blank" rel="noopener">JavaScript Scroll Events</a></li>
+                    <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Images/Using_gradients" target="_blank" rel="noopener">CSS Gradients</a></li>
+                    <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout" target="_blank" rel="noopener">CSS Flexbox</a></li>
+                    <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animations/Using" target="_blank" rel="noopener">CSS Animations</a></li>
+                    <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries" target="_blank" rel="noopener">CSS Media Queries</a></li>
+                    <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-fit" target="_blank" rel="noopener">CSS object-fit</a></li>
+                </ul>
+
+                <h3>Accessibility and Design</h3>
+                <ul>
+                    <li><a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener">W3C – Web Content Accessibility Guidelines 2.2</a></li>
+                    <li><a href="https://fonts.google.com/knowledge" target="_blank" rel="noopener">Google Fonts – Knowledge</a></li>
+                </ul>
+
+                <h3>Design Inspiration</h3>
+                <ul>
+                    <li><a href="https://marsrejects.com/" target="_blank" rel="noopener">Mars Rejects</a> – Inspiration for vertical scrolling layouts.</li>
+                </ul>
+
+                <h3>Course Materials</h3>
+                <p>
+                    TU Dublin Bootstrap lectures and laboratory materials
+                    were used as learning resources for Bootstrap components,
+                    responsive layouts and page structure.
+                </p>
+            </div>
+
+            <div class="documentation-card">
+                <h2>Hosted Website</h2>
+                <p>
+                    The published website URL should be added here once
+                    the portfolio has been deployed.
+                </p>
+                <!-- Add the published website URL here before submission. -->
+            </div>
+
+            <a href="index.html" class="btn contact-button">Return to Portfolio ↑</a>
+
+        </div>
+    </main>
+
+</body>
+</html>
